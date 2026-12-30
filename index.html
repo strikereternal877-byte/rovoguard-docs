@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RovoGuard — AI Credits &amp; License Waste Guard for Jira</title>
+  <meta name="description" content="Zero-egress FinOps app built on Atlassian Forge. Forecast Rovo AI credit burn, stop runaway agent spikes, export OWASP-safe chargebacks, and find idle seats across Jira, Confluence, JSM &amp; JPD." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #172033;
+      --border: #26324d;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #6366f1;
+      --accent-2: #38bdf8;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #172554 0%, var(--bg) 48%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 960px; margin: 0 auto; padding: 28px 20px 60px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px; padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.15rem; color: #fff; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border); }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.95rem; }
+    .hero { padding: 48px 0 32px; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.35);
+      color: var(--ok); font-size: 0.82rem; font-weight: 600; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.18; margin: 0 0 14px; color: #fff; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 720px; margin: 0 0 28px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px; margin-top: 24px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; color: #fff; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .steps {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 22px 24px; margin-top: 32px;
+    }
+    .steps h2 { margin-top: 0; font-size: 1.3rem; color: #fff; }
+    .steps ol { margin: 0; padding-left: 20px; color: var(--text); }
+    .steps li { margin-bottom: 8px; }
+    code {
+      background: rgba(99, 102, 241, 0.16); color: #c7d2fe;
+      padding: 2px 6px; border-radius: 5px; font-size: 0.88em;
+    }
+    footer {
+      margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      color: var(--muted); font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="app-icon.png" alt="RovoGuard icon" />
+        <span>RovoGuard</span>
+      </div>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">Zero External Egress &bull; Built on Atlassian Forge</span>
+      <h1>Stop Rovo AI Credit Overages &amp; Idle License Waste</h1>
+      <p class="lead">
+        RovoGuard gives Jira Admins and FinOps teams weighted burn-rate forecasting,
+        runaway AI agent spike alerts (&gt;2&times; baseline), CFO-ready department chargeback CSVs,
+        and multi-product inactive seat waste estimates — 100% inside Atlassian Cloud.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Weighted Credit Forecasting</h3>
+        <p>Tracks Month-to-Date burn and trailing 7-day weighted run rates to estimate month-end credits and overage USD, with automatic 70% / 85% / 100% alerts and a daily scheduled audit.</p>
+      </div>
+      <div class="card">
+        <h3>Runaway Agent Spike Alerts</h3>
+        <p>Detects any Rovo agent consuming more than 2&times; its trailing 7-day average so admins stop loops or noisy prompts before the bill arrives.</p>
+      </div>
+      <div class="card">
+        <h3>Chargeback &amp; Cost Centers</h3>
+        <p>Attributes usage to departments and cost centers (custom CSV mapping + clean <code>Unattributed</code> bucketing) and exports OWASP formula-injection safe CSVs.</p>
+      </div>
+      <div class="card">
+        <h3>Idle Seat Waste (4 Products)</h3>
+        <p>Estimates monthly and annual waste across Jira, Confluence, JSM, and JPD at 30 / 60 / 90+ days using Atlassian Admin user activity CSV imports or paginated Jira scans.</p>
+      </div>
+      <div class="card">
+        <h3>Zero-Egress Security</h3>
+        <p>Declares only <code>storage:app</code>, <code>read:jira-user</code>, and <code>read:jira-work</code>. Zero external network calls, zero third-party servers, zero tracking cookies.</p>
+      </div>
+      <div class="card">
+        <h3>1-Click Evaluation Dataset</h3>
+        <p>Try RovoGuard immediately after install with realistic sample data (including an intentional &gt;2.5&times; spike) and clear it anytime in one click.</p>
+      </div>
+    </section>
+
+    <section class="steps">
+      <h2>Quick Start Guide</h2>
+      <ol>
+        <li>Install <strong>RovoGuard: AI Credits &amp; License Waste</strong> from Atlassian Marketplace.</li>
+        <li>Open <strong>Settings &rarr; Apps &rarr; RovoGuard</strong> inside Jira Cloud.</li>
+        <li>Click <strong>Load Sample Dataset</strong> to explore alerts, chargebacks, and idle seat reclaim exports — or paste your real Rovo Usage CSV (<code>date,user,agent,credits,product</code>).</li>
+        <li>For exact inactive dates across Jira, Confluence, JSM &amp; JPD, paste your Atlassian Admin user activity CSV (<code>account_id,display_name,email,product,last_active_date,team,cost_center</code>) under the <strong>Idle License Waste</strong> tab.</li>
+        <li>Export OWASP-sanitized CSVs directly for CFO chargeback and IT seat reclamation.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 [YOUR_NAME] &bull; RovoGuard</span>
+      <span>Support: <a href="mailto:[YOUR_SUPPORT_EMAIL]">[YOUR_SUPPORT_EMAIL]</a></span>
+    </footer>
+  </div>
+</body>
+</html>
